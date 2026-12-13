@@ -66,22 +66,46 @@
 
 Peony is a virtual data room (VDR) platform for secure document sharing, page-level analytics, due diligence workflows, AI-powered Q&A, and legally binding e-signatures. Founded in 2021 by Deqian Jia and headquartered in San Francisco with a London office, Peony positions itself as a design-led, premium alternative to legacy VDR vendors such as DocSend, Datasite, Firmex, Digify, and Ideals. The platform offers NDA-gated access, dynamic viewer-identity watermarks, screenshot protection, granular permissions, custom-domain delivery, AI document extraction and redaction, and detailed audit logs. It is SOC 2 Type II certified and GDPR, CCPA, and HIPAA compliant, serving 5,900+ teams including YC startups, M&A advisors, and funds managing over $19.6B in assets.
 
-**Areas:** Company · Virtual Data Room · Document Sharing · Due Diligence · Mergers and Acquisitions · Document Security · E-Signature · Data Room · Software-as-a-Service
+**Areas:** Company · Virtual Data Room · Document Sharing · Due Diligence · Mergers and Acquisitions · Document Security · E-Signature · Software-as-a-Service
 
 ## Peony on APIs.io
 
 Everything profiled for Peony is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/peony/](https://apis.io/providers/peony/)** — or go straight to one of the APIs or properties below.
 
+### APIs (1)
+
+- [Peony API](https://apis.io/apis/peony/peony-api/) — Peony API as documented publicly. Contract generated from the documentation by API Evangelist (2026-12-13); not the provider's own document.
+
 ### Published properties
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
-#### Security (2)
+#### AsyncAPI (1)
+
+Event-driven and webhook contracts.
+
+- [Peony Webhooks](https://apis.io/asyncapis/peony/peony-webhooks/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Peony API Rules](https://apis.io/rules/peony/peony-rules/)
+
+#### Security (4)
 
 Authentication, trust centre, and vulnerability disclosure.
 
+- [Peony Authentication](https://apis.io/security/peony/peony-authentication/)
 - [Peony Domain Security](https://apis.io/security/peony/peony-domain-security/)
 - [Peony Trust Center](https://apis.io/security/peony/peony-trust-center/)
+- [Peony Vulnerability Disclosure](https://apis.io/security/peony/peony-vulnerability-disclosure/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [Peony Plans Pricing](https://apis.io/plans/peony/peony-plans-pricing/)
 
 ## Where to find this API
 
@@ -89,16 +113,19 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://www.peony.ink)
 - [Documentation](https://www.peony.ink/docs)
+- [Getting started](https://www.peony.ink/docs/features/security/saml-sso)
 - [Pricing](https://www.peony.ink/pricing)
 - [Sign up](https://app.peony.ink/signup)
+- [Changelog](https://www.peony.ink/changelog)
 - [Blog](https://www.peony.ink/blog)
 - [Compliance](https://www.peony.ink/features/security)
 - [Terms of service](https://www.peony.ink/terms)
 - [Privacy policy](https://www.peony.ink/privacy)
+- [Status](https://status.peony.ink/)
 
 ## API Evangelist rating
 
-**Kin Score 20.5** — emerging · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 20.3** — emerging · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
@@ -107,9 +134,9 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Contract governance | 0.0 |
 | Operational transparency | 0.0 |
 | Developer ergonomics | 11.9 |
-| Access clarity | 60.5 |
+| Access clarity | 63.8 |
 
-**Agent readiness 0.0** — human-only
+**Agent readiness 1.7** — human-only
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -125,15 +152,22 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Event Surface Described | — |
 | Agent Skills | — |
 | Well Known Catalog | — |
-| Consent Identity | — |
+| Consent Identity | signal |
 | Agent Card | — |
 | Dry Run Mode | — |
 | Delegated Identity | — |
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | yes |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 18.6** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 12.7** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/peony/](https://apis.io/providers/peony/).
 
